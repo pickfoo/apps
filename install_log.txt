@@ -1,0 +1,18 @@
+Scope: all 8 workspace projects
+Progress: resolved 1, reused 0, downloaded 0, added 0
+apps/consumer-app                        | ΓÇëWARNΓÇë deprecated react-native-vector-icons@10.3.0
+Progress: resolved 23, reused 18, downloaded 0, added 0
+Progress: resolved 32, reused 28, downloaded 0, added 0
+C:\Users\Minhaj\OneDrive\Desktop\Pickfoo.dev\apps\consumer-app:
+ΓÇëERR_PNPM_NO_MATCHING_VERSIONΓÇë No matching version found for react-native-web@~0.21.6 while fetching it from https://registry.npmjs.org/
+
+This error happened while installing a direct dependency of C:\Users\Minhaj\OneDrive\Desktop\Pickfoo.dev\apps\consumer-app
+
+The latest release of react-native-web is "0.21.2".
+
+Other releases are:
+  * next: 0.11.0-alpha.3
+  * experimental: 0.0.0-d48f63060
+  * canary: 0.0.0-dee1467a3
+
+If you need the full list of all 359 published versions run "$ pnpm view react-native-web versions".
